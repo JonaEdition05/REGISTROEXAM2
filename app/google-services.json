@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530878078333",
+    "project_id": "examdead-5b2fa",
+    "storage_bucket": "examdead-5b2fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530878078333:android:d5f710e231563e83608014",
+        "android_client_info": {
+          "package_name": "com.example.bank_j"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMapmHLJhBg7gdJvA5VRmUv7dVgkEBSU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
